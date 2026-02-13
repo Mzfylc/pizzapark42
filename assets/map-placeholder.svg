@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f7f2ec"/>
+  <g stroke="#e2d7cd" stroke-width="6" fill="none" opacity="0.9">
+    <path d="M50 120 H1150"/>
+    <path d="M50 280 H1150"/>
+    <path d="M50 440 H1150"/>
+    <path d="M50 600 H1150"/>
+  </g>
+  <g stroke="#e8ded5" stroke-width="6" fill="none" opacity="0.7">
+    <path d="M140 40 V760"/>
+    <path d="M380 40 V760"/>
+    <path d="M620 40 V760"/>
+    <path d="M860 40 V760"/>
+    <path d="M1100 40 V760"/>
+  </g>
+  <g>
+    <circle cx="760" cy="360" r="46" fill="#e31837" opacity="0.9"/>
+    <circle cx="760" cy="360" r="18" fill="#fff"/>
+  </g>
+  <text x="60" y="740" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#b9a79a">
+    Harita Görünümü (Geçici)
+  </text>
+</svg>

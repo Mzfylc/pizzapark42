@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kampanyalar • Pizza Park 42</title>
+    <link rel="stylesheet" href="./css/style.css?v=20260212" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <div class="brand-badge">
+            <img class="brand-logo" src="./assets/logo.png" alt="Pizza Park 42 Logo" />
+          </div>
+          <div>
+            <div class="brand-title">Pizza Park 42</div>
+            <small>Konya • Sıcacık pizza</small>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Anasayfa</a>
+          <a href="menu.html">Menü</a>
+          <a href="kampanyalar.html">Kampanyalar</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+        <div class="contact-pill">Sipariş: <span id="phone-pill">+90 000 000 00 00</span></div>
+      </div>
+    </div>
+
+    <section class="campaign-hero">
+      <div class="container campaign-hero-inner">
+        <div>
+          <span class="p2g-eyebrow">Kampanyalar</span>
+          <h1>Güncel Fırsatlar</h1>
+          <p>Haftalık ve aylık menüler, sepette ekstra indirimler.</p>
+          <div class="campaign-chips" id="campaign-chips"></div>
+        </div>
+        <div class="campaign-hero-card">
+          <img src="./assets/italyano.png" alt="Pizza Park 42 Kampanyalar" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section campaign-feature">
+      <div class="container campaign-feature-card">
+        <div>
+          <span class="p2g-eyebrow">Öne Çıkan</span>
+          <h2 id="campaign-feature-title">Aylık Fırsatlar</h2>
+          <p id="campaign-feature-desc">Sınırlı süreli menüler ve sepette avantajlı fiyatlar.</p>
+        </div>
+        <a class="btn" id="campaign-feature-btn" href="#">Sipariş Ver</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title p2g-title">
+          <div>
+            <span class="p2g-eyebrow">Kampanyalı</span>
+            <h2>Menüler</h2>
+          </div>
+          <span class="tag">Güncel</span>
+        </div>
+        <div class="cards campaign-grid" id="campaigns-grid"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h4 id="footer-brand">Pizza Park 42</h4>
+          <p>Gerçek pizza, gerçek lezzet.</p>
+        </div>
+        <div>
+          <h4>İletişim</h4>
+          <p id="footer-phone">+90 000 000 00 00</p>
+          <p id="footer-address">Konya / Ferhuniye</p>
+        </div>
+        <div>
+          <h4>Pizza Menüsü</h4>
+          <ul class="footer-menu">
+            <li><a href="menu.html#medium">Margarita</a></li>
+            <li><a href="menu.html#medium">Roma</a></li>
+            <li><a href="menu.html#medium">Milano</a></li>
+            <li><a href="menu.html#medium">Karışık</a></li>
+            <li><a href="menu.html#medium">Park Special</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/seed-data.js?v=20260212"></script>
+    <script src="./js/app.js?v=20260212"></script>
+  </body>
+</html>

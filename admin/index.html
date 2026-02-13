@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin • Pizza Park 42</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="admin-wrap">
+    <div class="container" style="padding: 40px 0;">
+      <div id="login-card" class="admin-card" style="max-width: 420px; margin: 0 auto;">
+        <h2 style="margin-top: 0;">Admin Girişi</h2>
+        <p>Bu panel sadece kampanya ve menü ürünlerini düzenlemek içindir.</p>
+        <form id="login-form">
+          <label for="admin-pass">Şifre</label>
+          <input id="admin-pass" type="password" required />
+          <div class="admin-actions" style="margin-top: 12px;">
+            <button class="btn" type="submit">Giriş Yap</button>
+            <a class="btn" href="../index.html" style="background: #fff; color: #f26b1d; border: 1px solid #f26b1d;">Siteye Dön</a>
+          </div>
+        </form>
+      </div>
+
+      <div id="admin-panel" style="display: none;">
+        <div class="admin-card" style="margin-bottom: 20px;">
+          <h2 style="margin-top: 0;">Veri Yönetimi</h2>
+          <p>Değişiklikler tarayıcıda saklanır. Kalıcı yapmak için JSON'u indirip sunucuda güncelle.</p>
+          <textarea id="json-input" rows="5" placeholder="Yeni data.json içeriğini buraya yapıştır"></textarea>
+          <div class="admin-actions">
+            <button id="import-json" class="btn" type="button">JSON Yükle</button>
+            <button id="export-json" class="btn" type="button">JSON İndir</button>
+          </div>
+        </div>
+
+        <div class="admin-card" style="margin-bottom: 20px;">
+          <h2 style="margin-top: 0;">Kampanyalar</h2>
+          <form id="campaign-form" class="admin-grid">
+            <div>
+              <label>Kategori</label>
+              <select id="campaign-category" name="category"></select>
+            </div>
+            <div>
+              <label>Ürün Adı</label>
+              <input name="name" required />
+            </div>
+            <div>
+              <label>Açıklama</label>
+              <textarea name="desc" rows="2"></textarea>
+            </div>
+            <div>
+              <label>Fiyat</label>
+              <input name="price" required />
+            </div>
+            <div>
+              <label>Eski Fiyat</label>
+              <input name="oldPrice" />
+            </div>
+            <input name="index" type="hidden" />
+            <div class="admin-actions">
+              <button class="btn" type="submit">Kaydet</button>
+              <button class="btn reset-btn" type="button" style="background: #fff; color: #f26b1d; border: 1px solid #f26b1d;">Temizle</button>
+            </div>
+          </form>
+          <div class="admin-list" id="campaign-list" style="margin-top: 16px;"></div>
+        </div>
+
+        <div class="admin-card">
+          <h2 style="margin-top: 0;">Menü Ürünleri</h2>
+          <form id="menu-form" class="admin-grid">
+            <div>
+              <label>Kategori</label>
+              <select id="menu-category" name="category"></select>
+            </div>
+            <div>
+              <label>Ürün Adı</label>
+              <input name="name" required />
+            </div>
+            <div>
+              <label>Açıklama</label>
+              <textarea name="desc" rows="2"></textarea>
+            </div>
+            <div>
+              <label>Fiyat</label>
+              <input name="price" required />
+            </div>
+            <div>
+              <label>Eski Fiyat</label>
+              <input name="oldPrice" />
+            </div>
+            <input name="index" type="hidden" />
+            <div class="admin-actions">
+              <button class="btn" type="submit">Kaydet</button>
+              <button class="btn reset-btn" type="button" style="background: #fff; color: #f26b1d; border: 1px solid #f26b1d;">Temizle</button>
+            </div>
+          </form>
+          <div class="admin-list" id="menu-list" style="margin-top: 16px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/seed-data.js"></script>
+    <script src="../js/admin.js"></script>
+  </body>
+</html>
